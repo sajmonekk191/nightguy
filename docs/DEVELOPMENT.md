@@ -71,7 +71,7 @@ src/
   engine/       the Dark Reader engine wrapped for NightGuy, built as a separate bundle
   popup/        the popup
   shared/       settings, colour maths and rules used by more than one part
-  _locales/     English and Czech texts
+  _locales/     English texts
 tests/
   unit/         pure logic (Vitest)
   e2e/          the built extension in Chromium (Playwright)

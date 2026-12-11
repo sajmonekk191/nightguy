@@ -9,7 +9,7 @@ package itself (`src/_locales/*/messages.json`, `package.json`).
 
 ## Store listing
 
-**Description (English):**
+**Description:**
 
 ```
 NightGuy makes the web easier on your eyes in the evening and at night.
@@ -29,29 +29,9 @@ Dark mode is powered by the open-source Dark Reader engine (MIT licence).
 Chrome does not let extensions change its own pages, such as the new tab page or the Chrome Web Store.
 ```
 
-**Description (Czech, for the Czech listing):**
-
-```
-NightGuy šetří oči, když jste večer a v noci na internetu.
-
-• Filtr modrého světla – zahřeje barvy každého webu, od beze změny až po světlo svíčky.
-• Jas – ztlumí stránky včetně obrázků a videí, nebo je naopak zesvětlí až na 200 %.
-• Tmavý režim – ztmaví světlé weby a ty, které jsou tmavé samy, nechá být. U každého webu si můžete vybrat.
-• Předvolby – Večer, Čtení a Film, každá si pamatuje vlastní nastavení.
-• Časový plán – zapne se na noc ve vašich hodinách nebo od západu do východu slunce a náběh i doběh jsou plynulé.
-• Pauza – vypněte ho na půl hodiny, hodinu nebo dvě a zapne se zase sám.
-• Zkratka – Alt+Shift+N (na Macu Option+Shift+N) ho kdekoli zapne nebo vypne.
-
-Soukromí na prvním místě: žádný účet, žádné servery, žádné sledování. Nastavení zůstává ve vašem prohlížeči a východ i západ slunce se počítá z časového pásma počítače, bez hledání na internetu.
-
-Tmavý režim pohání open-source engine Dark Reader (licence MIT).
-
-Chrome nedovoluje rozšířením měnit své vlastní stránky, například stránku nové karty nebo Chrome Web Store.
-```
-
 **Category:** Accessibility, if the list offers it; otherwise the closest to eye comfort.
 
-**Language:** English, then add Czech with the description above.
+**Language:** English only.
 
 **Graphic assets:**
 
