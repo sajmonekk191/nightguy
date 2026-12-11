@@ -1,0 +1,27 @@
+{
+  "name": "nightguy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension for night browsing: blue light filter, screen dimming and automatic dark mode.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs --release",
+    "dev": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node build.mjs --release && playwright test",
+    "check": "npm run typecheck && npm test && npm run test:e2e",
+    "package": "node build.mjs --release && cd dist && zip -qr ../nightguy.zip ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.11",
+    "darkreader": "4.9.135",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

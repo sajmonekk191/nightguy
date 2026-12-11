@@ -1,0 +1,7 @@
+html:not([data-nightguy]),
+html:not([data-nightguy]) body,
+html:not([data-nightguy]) body :not(iframe, img, picture, video, canvas, svg, svg *) {
+  background-color: #16171a !important;
+  border-color: #3a3d44 !important;
+  color: #dedcd7 !important;
+}

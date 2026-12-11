@@ -1,0 +1,64 @@
+{
+  "name": { "message": "NightGuy" },
+  "description": {
+    "message": "Easier nights for your eyes: cuts blue light, dims the screen and darkens every site that isn't dark already."
+  },
+  "commandToggle": { "message": "Turn NightGuy on or off" },
+  "stateOn": { "message": "On" },
+  "stateOff": { "message": "Off" },
+  "stateOnUntil": {
+    "message": "On until $TIME$",
+    "placeholders": { "time": { "content": "$1" } }
+  },
+  "stateOffUntil": {
+    "message": "Off until $TIME$",
+    "placeholders": { "time": { "content": "$1" } }
+  },
+  "stateRising": {
+    "message": "Easing in until $TIME$",
+    "placeholders": { "time": { "content": "$1" } }
+  },
+  "stateFalling": {
+    "message": "Fading out until $TIME$",
+    "placeholders": { "time": { "content": "$1" } }
+  },
+  "presets": { "message": "Preset" },
+  "presetEvening": { "message": "Evening" },
+  "presetReading": { "message": "Reading" },
+  "presetFilm": { "message": "Film" },
+  "pauseFor": { "message": "Back on in" },
+  "pause30": { "message": "30 min" },
+  "pause60": { "message": "1 h" },
+  "pause120": { "message": "2 h" },
+  "warmth": { "message": "Blue light filter" },
+  "brightness": { "message": "Brightness" },
+  "darkMode": { "message": "Dark mode" },
+  "schedule": { "message": "Schedule" },
+  "scheduleStart": { "message": "Start" },
+  "scheduleEnd": { "message": "End" },
+  "planMode": { "message": "Schedule by" },
+  "planHours": { "message": "Set hours" },
+  "planSun": { "message": "By the sun" },
+  "sunset": { "message": "Sunset" },
+  "sunrise": { "message": "Sunrise" },
+  "planSunUnknown": { "message": "The sun's times are not known for this time zone." },
+  "fade": { "message": "Fade" },
+  "fadeNone": { "message": "Instant" },
+  "fade30": { "message": "30 min" },
+  "fade60": { "message": "1 h" },
+  "fadeNote": { "message": "Filter and brightness ease in after the start and fade out before the end." },
+  "done": { "message": "Done" },
+  "levelOff": { "message": "Off" },
+  "percent": {
+    "message": "$VALUE$%",
+    "placeholders": { "value": { "content": "$1" } }
+  },
+  "siteDarkened": { "message": "Darkened" },
+  "siteNative": { "message": "Dark on its own" },
+  "siteLeft": { "message": "Left as it is" },
+  "siteToggle": {
+    "message": "Darken $HOST$",
+    "placeholders": { "host": { "content": "$1" } }
+  },
+  "pageUnreachable": { "message": "NightGuy can't change this page." }
+}

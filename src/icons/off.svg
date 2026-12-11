@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <mask id="bite">
+    <rect width="128" height="128" fill="#fff" />
+    <circle cx="80" cy="51" r="31" />
+  </mask>
+  <rect width="128" height="128" rx="30" fill="#262935" />
+  <circle cx="61" cy="67" r="36" fill="#7e8499" mask="url(#bite)" />
+</svg>
