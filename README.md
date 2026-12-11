@@ -62,6 +62,8 @@ sunrise are worked out from your computer's time zone, without looking anything 
 Chrome says NightGuy can read and change the websites you visit. That is how it recolours them, right inside your
 browser.
 
+The full policy is in [PRIVACY.md](PRIVACY.md).
+
 ## Good to know
 
 - Chrome does not let extensions change its own pages: `chrome://` pages, the Web Store and the new tab page.
